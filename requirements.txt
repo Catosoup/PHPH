@@ -1,0 +1,5 @@
+pyserial==3.5
+PyQt5==5.15.11
+PyVISA==1.15.0
+pyqtgraph==0.13.7
+numpy==2.3.3
